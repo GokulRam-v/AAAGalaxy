@@ -73,7 +73,7 @@ AAA Galaxy/
 | File | Path | Meaning / What it does |
 | --- | --- | --- |
 | `main.jsx` | `frontend/src/main.jsx` | Application startup file. Loads local `@fontsource/dm-sans` and `@fontsource/playfair-display` font weights, imports `index.css`, wraps `<App />` in `<BrowserRouter>` and `<StoreProvider>`, and renders into `#root`. |
-| `App.jsx` | `frontend/src/App.jsx` | Central React Router table mapping every URL path to its page inside `src/pages/`, adds `ScrollToTop` on navigation, redirects `/discover` -> `/collections` and `/help` -> `/support`, and mounts `<ToastBanner />`. |
+| `App.jsx` | `frontend/src/App.jsx` | Central React Router table mapping every URL path to its page inside `src/pages/`, adds `ScrollToTop` on navigation, redirects `/discover` -> `/collections` and `/help` -> `/support`, and mounts `<ToastBanner />` and `<SpeedInsights />` (`@vercel/speed-insights/react`). |
 | `index.css` | `frontend/src/index.css` | Imports Tailwind CSS (`@import "tailwindcss";`), defines luxury dark obsidian (`#131313`) and royal gold (`#f2ca50` / `#d4af37`) `@theme inline` tokens, font families, and base `html`/`body` styles. |
 
 ---

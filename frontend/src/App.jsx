@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { ToastBanner } from "@/components/layout/toast-banner";
 import HomePage from "@/pages/HomePage";
 import CollectionsPage from "@/pages/CollectionsPage";
@@ -60,6 +61,7 @@ export default function App() {
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <ToastBanner />
+      <SpeedInsights />
     </>
   );
 }
