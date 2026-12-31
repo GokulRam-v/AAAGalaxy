@@ -7,6 +7,11 @@ backend/node_modules/
 dist/
 frontend/dist/
 build/
+.next/
+frontend/.next/
+.vercel/
+frontend/.vercel/
+backend/.vercel/
 
 # environment secrets
 .env

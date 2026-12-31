@@ -6,6 +6,8 @@
 # build outputs
 /dist
 /build
+/.next
+/.vercel
 *.tsbuildinfo
 npm-debug.log*
 
