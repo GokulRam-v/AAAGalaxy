@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# build outputs
+dist/
+frontend/dist/
+build/
+
+# environment secrets
+.env
+.env*.local
+frontend/.env
+frontend/.env*.local
+!frontend/.env.example
+backend/.env
+backend/.env*.local
+!backend/.env.example

@@ -1,0 +1,15 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# build outputs
+/dist
+/build
+*.tsbuildinfo
+npm-debug.log*
+
+# environment secrets (never commit .env.local or .env)
+.env
+.env*.local
+!.env.example
